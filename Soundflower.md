@@ -1,4 +1,6 @@
-## Sample rates
+In this page you will find all information about soundflower.
+
+### Sample rates
 
 By default, the sample rate in Soundflower is set to `44100Hz`. If you desire
 to stream at higher sample rates you need to open the `Audio MIDI setup`
