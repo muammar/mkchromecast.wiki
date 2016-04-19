@@ -1,4 +1,6 @@
-### The MP3 audio format lossy data compression. 
+### Bitrates
+ 
+#### The MP3 audio format lossy data compression. 
 
 Audio quality improves with increasing bitrate:
 
