@@ -2,7 +2,7 @@
 
 In general, the higher the bitrates the better sound quality. Of course, this is not true in some cases. For instance, `aac` between `128-256k` is already considered transparent (in other words, average listeners does not listen any differences). Between `mp3` and `ogg`, from a bitrate of `128k` `ogg` gives a better quality than `320k` `mp3`.
 
-The sound quality from the better to the worse within lossy data compression:
+The sound quality from the better to the worse within lossy data compression formats:
 
 `aac` > `ogg` > `mp3`.
 
@@ -12,12 +12,12 @@ If you intend to use high bitrates for these lossy data compression audio format
 
 Audio quality improves with increasing bitrate:
 
-* 32 kbit/s – generally acceptable only for speech
-* 96 kbit/s – generally used for speech or low-quality streaming
-* 128 or 160 kbit/s – mid-range bitrate quality
-* 192 kbit/s – medium quality bitrate
-* 256 kbit/s – a commonly used high-quality bitrate
-* 320 kbit/s – highest level supported by the MP3 standard
+* 32 kbit/s – generally acceptable only for speech.
+* 96 kbit/s – generally used for speech or low-quality streaming.
+* 128 or 160 kbit/s – mid-range bitrate quality.
+* 192 kbit/s – medium quality bitrate.
+* 256 kbit/s – a commonly used high-quality bitrate.
+* 320 kbit/s – highest level supported by the MP3 standard. Used in `deezer`.
 
 #### The OGG audio format lossy data compression.
 
@@ -25,13 +25,18 @@ OGG provides the same quality for a lower filesize compared to MP3
 
 * 45 kbit/s or 48 kbit/s
 * 64 kbit/s
-* 80 kbit/s - medium quality bitrate
+* 80 kbit/s - medium quality bitrate.
 * 96 kbit/s
 * 112 kbit/s
-* 128 kbit/s - High quality
+* 128 kbit/s - High quality.
 * 160 kbit/s
 * 192 kbit/s
 * 224 kbit/s
 * 256 kbit/s
-* 320 kbit/s
+* 320 kbit/s - Used in `Spotify` premium.
 * 500 kbit/s
+
+#### The AAC audio format lossy data compression.
+
+* 128 kbit/s - High quality, Stereo.
+* 256 kbit/s - Quality as good as CD. Used in `Apple Music` service.
