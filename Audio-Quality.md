@@ -1,5 +1,13 @@
 ### Bitrates
 
+In general, the higher the bitrates the better sound quality. Of course, this is not true in some cases. For instance, `aac` between `128-256k` is already considered transparent (in other words, average listeners does not listen any differences). Between `mp3` and `ogg`, from a bitrate of `128k` `ogg` gives a better quality than `320k` `mp3`.
+
+The sound quality from the better to the worse within lossy data compression:
+
+`aac` > `ogg` > `mp3`.
+
+If you intend to use high bitrates for these lossy data compression audio formats, you should consider using `flac` or `wav`. 
+
 #### The MP3 audio format lossy data compression.
 
 Audio quality improves with increasing bitrate:
