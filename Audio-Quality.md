@@ -17,7 +17,7 @@ Audio quality improves with increasing bitrate:
 * 128 or 160 kbit/s – mid-range bitrate quality.
 * 192 kbit/s – medium quality bitrate.
 * 256 kbit/s – a commonly used high-quality bitrate.
-* 320 kbit/s – highest level supported by the MP3 standard. Used in `deezer`.
+* 320 kbit/s – highest level supported by the MP3 standard. Used in `Deezer`.
 
 #### The OGG audio format lossy data compression.
 
@@ -40,3 +40,4 @@ OGG provides the same quality for a lower filesize compared to MP3
 
 * 128 kbit/s - High quality, Stereo.
 * 256 kbit/s - Quality as good as CD. Used in `Apple Music` service.
+* 320 kbit/s - Used in `Tidal` high quality.
