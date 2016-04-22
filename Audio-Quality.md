@@ -6,7 +6,7 @@ The sound quality from the better to the "worse" lossy data compression formats:
 
 `aac` > `ogg` > `mp3`.
 
-If you intend to use high bitrates for these lossy data compression audio formats, you should consider using `flac` or `wav`. 
+If you intend to use high bitrates for these lossy data compression audio formats, you should instead consider using `flac` or `wav`. 
 
 #### The MP3 audio format lossy data compression.
 
