@@ -6,7 +6,7 @@ By default, the sample rate in Soundflower is set to `44100Hz`. A good question 
 
 #### Which sample rate to use?
 
-- `48000Hz`: sampling rate of audio in
+- `48000Hz`: sampling rate of audio in DVDs.
 - `44100Hz`: sampling rate of audio CDs giving a 20 kHz maximum
 - `32000Hz`: sampling rate of audio quality a little below FM radio
 - `22050Hz`: sampling rate of audio quality of AM radio.
