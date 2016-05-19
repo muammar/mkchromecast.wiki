@@ -1,5 +1,13 @@
 ### Bitrates
 
+In **mkchromecast** you can modify the bitrate to stream using the `-b` or `--bitrate` options:
+
+```
+python mkchromecast.py -b 320
+```
+
+If you are using the system tray, there is an option in the `Preferences` menu.
+
 In general, the higher the bitrates the better sound quality. Of course, this is not true in some cases. For instance, `aac` between `128-256k` is already considered transparent (in other words, average listeners do not perceive any differences). Between `mp3` and `ogg`, starting from a bitrate of `128k`, `ogg` already delivers a better sound quality than `320k` `mp3`.
 
 The sound quality from the better to the "worse" lossy data compression formats:
