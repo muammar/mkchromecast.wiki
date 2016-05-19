@@ -1,25 +1,25 @@
-#### The application stopped working, and I have no audio in my computer! What the heck?!
+##### The application stopped working, and I have no audio in my computer! I will sue you!
 
-You need to reset the audio. To do so, `python mkchromecast.py -r`  or if you are using the system tray, start it again and click on the `Reset audio...`.
+Please don't panic!. You only need to reset the audio. To do so execute `python mkchromecast.py -r`,  or if you are using the system tray, start it again and click on the `Reset audio...`.
 
-#### Why I only see one backend in the system tray?
+##### Why I only see one backend in the system tray?
 
 The system tray checks if you have installed either `ffmpeg` or `avconv` in your `PATH`. If they are not found, the system tray does not show them.
 
-#### Why in Mac OS X am I always asked to allow the incoming connection?
+##### Why in Mac OS X am I always asked to allow the incoming connection?
 
 This is because you have the firewall turned on, and my application is not signed. Therefore you have to add an
 exception to the firewall in order to avoid the need of allowing incoming connections when using **mkchromecast**. To do so, please refer to **Allowing specific applications** in
 [https://support.apple.com/en-us/HT201642](https://support.apple.com/en-us/HT201642).
 
-#### How to change the audio quality?
+##### How to change the audio quality?
 
 That depends mostly on three factors: `bitrate`, `sample rate` and `audio coding formats`. You may [try changing the bitrate](https://github.com/muammar/mkchromecast/wiki/Audio-Quality) or [setting a higher sample rate](https://github.com/muammar/mkchromecast/wiki/Soundflower). If you intend to use `bitrates` larger than 320 try lossless audio coding formats, *e.g.*: `wav` or `flac`.
 
-#### I am in Linux, how can I cast using mkchromecast?
+##### I am in Linux, how can I cast using mkchromecast?
 
 [Check this link](https://github.com/muammar/mkchromecast/wiki/Linux).
 
-#### Does the system tray work in Linux?
+##### Does the system tray work in Linux?
 
 Yes, it does. It is written using the Qt5 python bindings. You need to have them available in your installation to use the system tray.
