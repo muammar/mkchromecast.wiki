@@ -16,3 +16,7 @@ That depends mostly on three factors: `bitrate`, `sample rate` and `audio coding
 #### I am in Linux, how can I cast using mkchromecast?
 
 [Check this link](https://github.com/muammar/mkchromecast/wiki/Linux).
+
+#### Does the system tray work in Linux?
+
+Yes, it does. It is written using the Qt5 python bindings. You need to have them available in your installation to use the system tray.
