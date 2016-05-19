@@ -8,3 +8,7 @@ This is because my application is not signed. Therefore you have to add an
 exception to avoid allowing the incoming connections when using it. To do so,
 please refer to **Allowing specific applications** in
 [https://support.apple.com/en-us/HT201642](https://support.apple.com/en-us/HT201642).
+
+#### How to change the audio quality?
+
+That depends mostly on three factors: `bitrate`, `sample rate` and `audio coding formats`. You may [try changing the bitrate](https://github.com/muammar/mkchromecast/wiki/Audio-Quality) or [setting a higher sample rate](https://github.com/muammar/mkchromecast/wiki/Soundflower). If you intend to use `bitrates` larger than 320 try lossless audio coding formats, *e.g.*: `wav` or `flac`.
