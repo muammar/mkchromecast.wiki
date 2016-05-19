@@ -1,3 +1,7 @@
+#### The application stopped working, and I have no audio in my computer! What the heck?!
+
+You need to reset the audio. To do so, `python mkchromecast.py -r`  or if you are using the system tray, start it again and click on the `Reset audio...`.
+
 #### Why I only see one backend in the system tray?
 
 The system tray checks if you have installed either `ffmpeg` or `avconv` in your `PATH`. If they are not found, the system tray does not show them.
