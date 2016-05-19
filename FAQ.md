@@ -12,3 +12,7 @@ please refer to **Allowing specific applications** in
 #### How to change the audio quality?
 
 That depends mostly on three factors: `bitrate`, `sample rate` and `audio coding formats`. You may [try changing the bitrate](https://github.com/muammar/mkchromecast/wiki/Audio-Quality) or [setting a higher sample rate](https://github.com/muammar/mkchromecast/wiki/Soundflower). If you intend to use `bitrates` larger than 320 try lossless audio coding formats, *e.g.*: `wav` or `flac`.
+
+#### I am in Linux, how can I cast using mkchromecast?
+
+[Check this link](https://github.com/muammar/mkchromecast/wiki/Linux).
