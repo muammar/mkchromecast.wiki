@@ -4,9 +4,8 @@ The system tray checks if you have installed either `ffmpeg` or `avconv` in your
 
 #### Why in Mac OS X am I always asked to allow the incoming connection?
 
-This is because my application is not signed. Therefore you have to add an
-exception to avoid allowing the incoming connections when using it. To do so,
-please refer to **Allowing specific applications** in
+This is because you have the firewall turned on, and my application is not signed. Therefore you have to add an
+exception to the firewall in order to avoid the need of allowing incoming connections when using **mkchromecast**. To do so, please refer to **Allowing specific applications** in
 [https://support.apple.com/en-us/HT201642](https://support.apple.com/en-us/HT201642).
 
 #### How to change the audio quality?
