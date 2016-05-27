@@ -1,4 +1,4 @@
-If for any reason you want to build the latest version in github of **mkchromecast**, you need to install all python requirements contained in `requirements_app.txt`:
+If for any reason you want to build the latest version in github of **mkchromecast**, or if you are seeing the [Illegal instruction: 4](https://github.com/muammar/mkchromecast/issues/4) error you need to install all python requirements contained in `requirements_app.txt`:
 
 ```
 pip install -r requirements_app.txt
