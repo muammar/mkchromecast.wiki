@@ -1,13 +1,13 @@
-If for any reason you want to build the latest version in github of **mkchromecast**, or if you are seeing the [Illegal instruction: 4](https://github.com/muammar/mkchromecast/issues/4) error you need to install all python requirements contained in `requirements_app.txt`:
+If for any reason you want to build the latest version in github of **mkchromecast**, or if you are seeing the [Illegal instruction: 4](https://github.com/muammar/mkchromecast/issues/4) error you need to install all **python3** and all requirements contained in `requirements_app.txt`:
 
 ```
-pip install -r requirements_app.txt
+pip3 install -r requirements_app.txt
 ``` 
 
 Then, you also need to install the following:
 
 ```
-pip install bs4 google py2app
+pip3 install bs4 google py2app
 ```
 
 Once the requirements are fulfilled, you will need to install `pyqt5` using `homebrew`:
