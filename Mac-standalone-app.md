@@ -1,5 +1,29 @@
-If for any reason you want to build the latest version in github of **mkchromecast**, you need to install all python requirements contained in `requirements.txt` as well as `py2app`. Once you have everything installed, you need to execute the Makefile as follows:
+If for any reason you want to build the latest version in github of **mkchromecast**, you need to install all python requirements contained in `requirements_app.txt`:
+
+```
+pip install -r requirements_app.txt
+``` 
+
+Then, you also need to install the following:
+
+```
+pip install bs4 google py2app
+```
+
+Once the requirements are fulfilled, you will need to install `pyqt5` using `homebrew`:
+
+```
+brew install pyqt5 --with-python
+```
+
+Once it is done, use the `Makefile` as follows:
 
 ```
 make deploy
+```
+
+This should create a `mkchromecast/dist` directory with both `dmg` and `app` files. Drag to install the app. Then, you can `clean` as follows:
+
+```
+make clean
 ```
