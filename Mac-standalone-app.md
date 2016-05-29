@@ -10,10 +10,10 @@ Then, you also need to install the following:
 pip3 install bs4 google py2app
 ```
 
-Once the requirements are fulfilled, you will need to install `pyqt5` using `homebrew`:
+Once the requirements are fulfilled, you will need to install `pyqt5` and `qt5` using `homebrew`:
 
 ```
-brew install pyqt5 --with-python
+brew install pyqt5 --with-python qt5
 ```
 
 Once it is done, use the `Makefile` as follows:
