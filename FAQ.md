@@ -6,7 +6,7 @@ Please don't panic!. You only need to reset the audio. To do so execute `python 
 
 The system tray checks if you have installed either `ffmpeg` or `avconv` in your `PATH`. If they are not found, the system tray does not show them.
 
-##### Why in Mac OS X am I always asked to allow the incoming connection?
+##### Why in Mac OS X I am always asked to allow the incoming connection?
 
 This is because you have the firewall turned on, and my application is not signed. Therefore you have to add an
 exception to the firewall in order to avoid the need of allowing incoming connections when using **mkchromecast**. To do so, please refer to **Allowing specific applications** in
@@ -14,7 +14,7 @@ exception to the firewall in order to avoid the need of allowing incoming connec
 
 ##### How to change the audio quality?
 
-That depends mostly on three factors: `bitrate`, `sample rate` and `audio coding formats`. You may [try changing the bitrate](https://github.com/muammar/mkchromecast/wiki/Audio-Quality) or [setting a higher sample rate](https://github.com/muammar/mkchromecast/wiki/Soundflower). If you intend to use `bitrates` larger than 320 try lossless audio coding formats, *e.g.*: `wav` or `flac`.
+That depends mostly on four factors: `bitrate`, `sample rate`, `audio coding formats` and how "audiophile" you are :). You may [try playing with the bitrate](https://github.com/muammar/mkchromecast/wiki/Audio-Quality) or [setting a higher sample rate](https://github.com/muammar/mkchromecast/wiki/Soundflower). If you intend to use `bitrates` larger than 320 try lossless audio coding formats, *e.g.*: `wav` or `flac`.
 
 ##### I am in Linux, how can I cast using mkchromecast?
 
