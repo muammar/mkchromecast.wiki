@@ -7,7 +7,8 @@ pip3 install -r requirements_app.txt
 Then, you also need to install the following:
 
 ```
-pip3 install bs4 google py2app
+pip3 install bs4 
+pip3 install google py2app
 ```
 
 Once the requirements are fulfilled, you will need to install `pyqt5` and `qt5` using `homebrew`:
