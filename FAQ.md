@@ -1,10 +1,10 @@
 ##### The application stopped working, and I have no audio in my computer! I will sue you!
 
-Please don't panic!. You only need to reset the audio. To do so execute `python mkchromecast.py -r`,  or if you are using the system tray, start it again and click on the `Reset audio...`.
+Please don't panic!. You only need to reset the audio. To do so execute `python mkchromecast.py -r`,  or if you are using the system tray, start it again and click on the `Reset audio...` option.
 
 ##### Why I only see one backend in the system tray?
 
-The system tray checks if you have installed either `ffmpeg` or `avconv` in your `PATH`. If they are not found, the system tray does not show them.
+The system tray checks if you have installed any of the `backends` in your `PATH`. If they are not found, the system tray does not show them.
 
 ##### Why in Mac OS X I am always asked to allow the incoming connection?
 
@@ -14,9 +14,9 @@ exception to the firewall in order to avoid the need of allowing incoming connec
 
 ##### How to change the audio quality?
 
-That depends mostly on four factors: `bitrate`, `sample rate`, `audio coding formats` and how "audiophile" you are :). You may [try playing with the bitrate](https://github.com/muammar/mkchromecast/wiki/Audio-Quality) or [setting a higher sample rate](https://github.com/muammar/mkchromecast/wiki/Soundflower). If you intend to use `bitrates` larger than 320 try lossless audio coding formats, *e.g.*: `wav` or `flac`.
+That depends mostly on four factors: `bitrate`, `sample rate`, `audio coding formats` and how "audiophile" you are :). You may [try playing with the bitrate](https://github.com/muammar/mkchromecast/wiki/Audio-Quality) or [setting a higher sample rate](https://github.com/muammar/mkchromecast/wiki/Soundflower). If you intend to use `bitrates` larger than 320 try lossless audio coding formats instead, *e.g.*: `wav` or `flac`.
 
-##### I am in Linux, how can I cast using mkchromecast?
+##### I am in Linux, how can I cast with mkchromecast?
 
 [Check this link](https://github.com/muammar/mkchromecast/wiki/Linux).
 
@@ -28,4 +28,4 @@ Yes, it does. It is written using the Qt5 python bindings. You need to have them
 ##### It seems the microphone audio is being casted to my google cast device in Mac OS X?
 
 This is possibly due to Soundflower. See this
-[thread](https://www.reddit.com/r/Chromecast/comments/4bemu2/an_alternative_to_soundcast_written_in_python/d3tdu7b).
+[thread](https://www.reddit.com/r/Chromecast/comments/4bemu2/an_alternative_to_soundcast_written_in_python/d3tdu7b). Verify that you have installed the [latest available version](https://github.com/muammar/mkchromecast/releases).
