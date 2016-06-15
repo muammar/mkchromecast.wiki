@@ -6,7 +6,7 @@ Please don't panic!. You only need to reset the audio. To do so execute `python 
 
 The system tray checks if you have installed either `ffmpeg` or `avconv` in your `PATH`. If they are not found, the system tray does not show them.
 
-##### Why in Mac OS X I am always asked to allow the incoming connection?
+##### Why in macOS I am always asked to allow the incoming connection?
 
 This is because you have the firewall turned on, and my application is not signed. Therefore you have to add an
 exception to the firewall in order to avoid the need of allowing incoming connections when using **mkchromecast**. To do so, please refer to **Allowing specific applications** in
@@ -25,7 +25,7 @@ That depends mostly on four factors: `bitrate`, `sample rate`, `audio coding for
 Yes, it does. It is written using the Qt5 python bindings. You need to have them available in your installation to use the system tray.
 
 
-##### It seems the microphone audio is being casted to my google cast device in Mac OS X?
+##### It seems the microphone audio is being casted to my google cast device in macOS?
 
 This is possibly due to Soundflower. See this
 [thread](https://www.reddit.com/r/Chromecast/comments/4bemu2/an_alternative_to_soundcast_written_in_python/d3tdu7b).

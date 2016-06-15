@@ -14,7 +14,7 @@ By default, the sample rate in Soundflower is set to `44100Hz`. A good question 
 #### How to change the sampling rate
 
 If you desire to stream at higher sample rates you need to open the `Audio MIDI setup`
-application that comes in Mac OS X. Then, select the audio device `Soundflower
+application that comes in macOS. Then, select the audio device `Soundflower
 (2ch)`, and modify in both `Input/Output` the sample rate to the desired value.
 Note that the Google Cast devices audio do  not support more than `96000Hz`.
 See the picture below to have an example when the sample rate is changed from
