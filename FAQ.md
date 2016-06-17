@@ -13,7 +13,7 @@ This is because you have the **firewall turned on**, and my application is not s
 
 ##### How to change audio quality?
 
-That depends mostly on four factors: `bitrate`, `sample rate`, `audio coding formats` and how "audiophile" you are :). You may [try playing with the bitrate](https://github.com/muammar/mkchromecast/wiki/Audio-Quality) or [setting a higher sample rate](https://github.com/muammar/mkchromecast/wiki/Soundflower). If you intend to use `bitrates` larger than 320 try lossless audio coding formats instead, *e.g.*: `wav` or `flac`.
+That depends mostly on four factors: `bitrate`, `sample rate`, `audio coding formats` and how "audiophile" you are :). You may [try playing with the bitrate](https://github.com/muammar/mkchromecast/wiki/Audio-Quality) or [setting a higher sample rate](https://github.com/muammar/mkchromecast/wiki/Sample-rates). If you intend to use `bitrates` larger than 320 try lossless audio coding formats instead, *e.g.*: `wav` or `flac`.
 
 ##### I am in Linux, how can I cast with mkchromecast?
 
