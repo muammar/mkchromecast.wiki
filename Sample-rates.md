@@ -1,13 +1,15 @@
 By default, the sample rate in Soundflower is set to `44100Hz`. A good question is the following one:
 
-#### Which sample rate to use?
+### Which sample rate to use?
 
 - `48000Hz`: sampling rate of audio in DVDs.
 - `44100Hz`: sampling rate of audio CDs giving a 20 kHz maximum
 - `32000Hz`: sampling rate of audio quality a little below FM radio
 - `22050Hz`: sampling rate of audio quality of AM radio.
 
-#### How to change the sampling rate
+### How to change the sampling rate
+
+#### Soundflower
 
 If you desire to stream at higher sample rates you need to open the `Audio MIDI setup`
 application that comes in macOS. Then, select the audio device `Soundflower
