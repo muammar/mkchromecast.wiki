@@ -9,7 +9,7 @@ By default, the sample rate in Soundflower is set to `44100Hz`. A good question 
 
 ### How to change the sampling rate
 
-#### Soundflower
+#### Soundflower (macOS)
 
 If you desire to stream at higher sample rates you need to open the `Audio MIDI setup`
 application that comes in macOS. Then, select the audio device `Soundflower
