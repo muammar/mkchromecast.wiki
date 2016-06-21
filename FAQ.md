@@ -1,6 +1,6 @@
 ##### The application stopped working, and I have no audio in my computer! I will sue you!
 
-Please don't panic!. You only need to reset the audio. To do so execute `python mkchromecast.py -r`,  or if you are using the system tray, start it again and click on the `Reset audio...` option. Another option is to go to `System Preferences` > `Sound` and select: `Internal Speakers` in `Output`, and `Internal Microphone` in `Input`. 
+Please don't panic!. You only need to reset the audio. To do so execute `python mkchromecast.py -r`,  or if you are using the system tray, start it again and click on the `Reset audio` option. Another option is to go to `System Preferences` > `Sound` and select: `Internal Speakers` in `Output`, and `Internal Microphone` in `Input`.
 
 ##### Why I only see one backend in the system tray?
 
