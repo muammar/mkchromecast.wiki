@@ -2,7 +2,7 @@
 
 This is more likely to happen in macOS, and don't panic!. You only need to reset the audio. To do so execute `python mkchromecast.py -r`,  or if you are using the system tray, start it again and click on the `Reset audio` option. Another option is to go to `System Preferences` > `Sound` and select: `Internal Speakers` in `Output`, and `Internal Microphone` in `Input`.
 
-##### Why I only see one backend in the system tray?
+##### Why I see just one backend in the system tray?
 
 The system tray checks if you have installed any of the `backends` in your `PATH`. If they are not found, the system tray does not show them.
 
