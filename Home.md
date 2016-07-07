@@ -4,4 +4,4 @@ Welcome to the **mkchromecast** wiki! Below you will find some links of interest
 * [Sample rates](https://github.com/muammar/mkchromecast/wiki/Sample-rates).
 * [Audio Quality](https://github.com/muammar/mkchromecast/wiki/Audio-Quality) (information about `bitrates`).
 * [Linux](https://github.com/muammar/mkchromecast/wiki/Linux) (information for Linux users).
-* [Creating the macOS standalone app](https://github.com/muammar/mkchromecast/wiki/Mac-standalone-app).
+* [Creating the macOS standalone app](https://github.com/muammar/mkchromecast/wiki/macOS-standalone-app).
