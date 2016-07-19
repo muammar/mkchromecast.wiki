@@ -1,3 +1,5 @@
+In this page you will find a recompilation of frequently asked questions. You can also navigate the pages shown in the right side bar of this wiki.
+
 ### The application stopped working, and I have no audio in my computer! I will sue you!
 
 This is more likely to happen in macOS, and don't panic!. You only need to reset the audio. To do so execute `python mkchromecast.py -r`,  or if you are using the system tray, start it again and click on the `Reset audio` option. Another option is to go to `System Preferences` > `Sound` and select: `Internal Speakers` in `Output`, and `Internal Microphone` in `Input`.
