@@ -6,7 +6,7 @@ No. You can use the system tray menu by installing the standalone macOS app, or 
 
 ### The application stopped working, and I have no audio in my computer! I will sue you!
 
-This is more likely to happen in macOS, and don't panic!. You only need to reset the audio. To do so execute `python mkchromecast.py -r`,  or if you are using the system tray, start it again and click on the `Reset audio` option. Another option is to go to `System Preferences` > `Sound` and select: `Internal Speakers` in `Output`, and `Internal Microphone` in `Input`.
+This is more likely to happen in macOS, and don't panic!. You only need to reset the audio. To do so execute `python mkchromecast.py -r`,  or if you are using the system tray, start it again and click on the `Reset audio` option. Another possibility is to go to `System Preferences` > `Sound` and select: `Internal Speakers` in `Output`, and `Internal Microphone` in `Input`.
 
 ### My headphones are not playing any sound after installing mkchromecast in macOS
 
