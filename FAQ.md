@@ -1,4 +1,8 @@
-In this page you will find a recompilation of frequently asked questions. You can also navigate the pages shown in the right side bar of this wiki.
+In this page you will find a recompilation of frequently asked questions. You can also navigate the pages shown in the right sidebar of this wiki.
+
+### Does mkchromecast only work from command line?
+
+No. You can use the system tray menu by installing the standalone macOS app, or the debian package from the [download section](https://github.com/muammar/mkchromecast/releases/latest).
 
 ### The application stopped working, and I have no audio in my computer! I will sue you!
 
