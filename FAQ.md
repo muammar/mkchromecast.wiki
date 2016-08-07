@@ -14,7 +14,7 @@ This is because of the method employed to change `input/output` sources (`bin/au
 
 ### Why do I see just one backend in the system tray?
 
-The system tray checks if you have installed any of the supported `backends` in your `PATH`. If they are not found, the system tray does not show them.
+The system tray checks if you have installed any of the supported `backends` in your `PATH` ([see here](https://github.com/muammar/mkchromecast/blob/master/mkchromecast/preferences.py#L22)). If they are not found, the system tray does not show them.
 
 ### Why am I always asked to allow the incoming connection in macOS?
 
