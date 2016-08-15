@@ -37,3 +37,7 @@ Yes, it does. It is written using the Qt5 python bindings. You need to have them
 
 This is possibly due to Soundflower. See this
 [thread](https://www.reddit.com/r/Chromecast/comments/4bemu2/an_alternative_to_soundcast_written_in_python/d3nqcza). Verify that you have installed the [latest available version](https://github.com/muammar/mkchromecast/releases/latest).
+
+### Are there known issues?
+
+Yes, please [check here](https://github.com/muammar/mkchromecast#known-issues).
