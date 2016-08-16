@@ -1,5 +1,5 @@
-Pulseaudio sink in Linux
-========================
+How to use mkchromecast in Linux
+================================
 
 To use **mkchromecast** you need to get into the cloned **mkchromecast**
 directory and execute:
@@ -32,3 +32,7 @@ in the gif below:
 ![Example of using mkchromecast](https://raw.githubusercontent.com/muammar/mkchromecast/master/images/mkchromecast_linux.gif)
 
 After that, you are good to go.
+
+# Unmet dependencies
+
+It has been reported by some users running ubuntu some unmet dependencies. If you are experiencing this error, please [check this report](https://github.com/muammar/mkchromecast/issues/9). 
