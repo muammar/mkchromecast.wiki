@@ -38,6 +38,10 @@ Yes, it does. It is written using the Qt5 python bindings. You need to have them
 This is possibly due to Soundflower. See this
 [thread](https://www.reddit.com/r/Chromecast/comments/4bemu2/an_alternative_to_soundcast_written_in_python/d3nqcza). Verify that you have installed the [latest available version](https://github.com/muammar/mkchromecast/releases/latest).
 
+### dpkg: error processing package mkchromecast (--install)
+
+If you have problems with dependencies, please [check here](https://github.com/muammar/mkchromecast/issues/9).
+
 ### Are there known issues?
 
 Yes, please [check here](https://github.com/muammar/mkchromecast#known-issues).
