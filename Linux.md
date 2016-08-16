@@ -1,5 +1,4 @@
-How to use mkchromecast in Linux
-================================
+# How to use mkchromecast
 
 To use **mkchromecast** you need to get into the cloned **mkchromecast**
 directory and execute:
