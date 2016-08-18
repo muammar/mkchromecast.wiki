@@ -1,4 +1,4 @@
-In this page you will find a recompilation of frequently asked questions. You can also navigate the pages shown in the right sidebar of this wiki.
+In this page you will find a recompilation of frequently asked questions. You can also **navigate the pages shown in the right sidebar** of this [wiki](https://github.com/muammar/mkchromecast/wiki).
 
 ### Does mkchromecast only work from command line?
 
