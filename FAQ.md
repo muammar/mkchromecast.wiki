@@ -42,6 +42,10 @@ This is possibly due to Soundflower. See this
 
 If you have problems with dependencies, please [check here](https://github.com/muammar/mkchromecast/issues/9).
 
+### Has mkchromecast 24bits/96000Hz capability?
+
+Yes, but only if you are using `ffmpeg` or `avconv` and the following: `wav + 960000Hz` or  `flac + 96000Hz`. [See this report](https://github.com/muammar/mkchromecast/issues/11).
+
 ### Are there known issues?
 
 Yes, please [check here](https://github.com/muammar/mkchromecast#known-issues).
