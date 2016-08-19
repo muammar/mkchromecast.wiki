@@ -44,7 +44,7 @@ If you have problems with dependencies, please [check here](https://github.com/m
 
 ### Has mkchromecast 24bits/96000Hz capability?
 
-Yes, but only if you are using `ffmpeg` or `avconv`. Additionally, only the following combinations achieve it: `wav + 960000Hz` or  `flac + 96000Hz`. [See this report](https://github.com/muammar/mkchromecast/issues/11).
+Yes, but only if you are using `ffmpeg` or `avconv`. Additionally, it just works for the following combinations: `wav + 960000Hz` or  `flac + 96000Hz`. [See this report](https://github.com/muammar/mkchromecast/issues/11).
 
 ### Are there known issues?
 
