@@ -60,3 +60,10 @@ OGG provides the same quality for a lower filesize compared to MP3
 * 128 kbit/s - High quality, Stereo.
 * 256 kbit/s - Quality as good as CD. Used in `Apple Music` service.
 * 320 kbit/s - Used in `Tidal` high quality subscription.
+
+### High audio resolution (24-bits/96kHz)
+
+**mkchromecast** lets you cast using `24-bits/96kHz` high audio resolution. This is the maximum chromecast audio capability. The supported codecs are: `wav` and `flac`. In spite of the fact that `aac` can use `96000Hz`, the bitrate corresponds to that of a lossy data compression format. Therefore, the following combinations can achieve this `24-bits/96kHz` capability:
+
+* `wav` + `96000Hz` sample rate.
+* `flac` + `96000Hz` sample rate.
