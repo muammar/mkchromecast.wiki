@@ -31,7 +31,7 @@ That depends mostly on four factors: `bitrate`, `sample rate`, `audio coding for
 
 ### Does the system tray work in Linux?
 
-Yes, it does. It is written using the Qt5 python bindings. You need to have them available in your linux distribution to use the system tray.
+Yes, it does. It is written using the Qt5 python bindings. You need to have them available in your linux distribution to use the system tray. Install `python-pyqt5` package. See https://github.com/muammar/mkchromecast/issues/10.
 
 ### It seems the microphone audio is being casted to my google cast device in macOS?
 
