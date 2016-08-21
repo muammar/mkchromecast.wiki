@@ -73,3 +73,5 @@ As for the bitrates,  wav operates about `1411 kb/s`, while flac does it at `~90
 
 * `wav` + `96000Hz` sample rate.
 * `flac` + `96000Hz` sample rate.
+
+Reference: [#11](https://github.com/muammar/mkchromecast/issues/11).
