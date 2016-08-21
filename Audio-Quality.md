@@ -20,7 +20,7 @@ You can use different audio formats provided you install `ffmpeg` or `avconf` as
 python mkchromecast.py --encoder-backend ffmpeg -c ogg
 ```
 
-If you intend to use high bitrates for these lossy data compression audio formats, you should instead consider using `flac` or `wav`. 
+If you intend to use high bitrates for these lossy data compression audio formats, you should instead consider using `flac` or `wav`.
 
 ```
 python mkchromecast.py --encoder-backend ffmpeg -c flac
@@ -63,11 +63,11 @@ OGG provides the same quality for a lower filesize compared to MP3
 
 #### Lossless formats
 
-`wav` and `flac` are considered lossless formats. When using `ffmpeg` or `avconv` encoder backends, the option `'-acodec pcm_s24le'` assures 24-bits. 
+`wav` and `flac` are considered lossless formats. When using `ffmpeg` or `avconv` encoder backends, the option `'-acodec pcm_s24le'` assures 24-bit.
 
 As for the bitrates,  wav operates about `1411 kb/s`, while flac does it at `~900 kb/s`.
 
-### High audio resolution (24-bits/96kHz)
+### High audio resolution (24-bit/96kHz)
 
 **mkchromecast** lets you cast using `24-bit/96kHz` high audio resolution. This is the *maximum chromecast audio capability*. The supported codecs are: `wav` and `flac`. In spite of the fact that `aac` can use `96000Hz` sample rate, the bitrate corresponds to that of a lossy data compression format. Therefore, the following combinations can achieve this `24-bit/96kHz` capability:
 
