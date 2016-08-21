@@ -69,7 +69,7 @@ As for the bitrates,  wav operates about `1411 kb/s`, while flac does it at `~90
 
 ### High audio resolution (24-bits/96kHz)
 
-**mkchromecast** lets you cast using `24-bits/96kHz` high audio resolution. This is the maximum chromecast audio capability. The supported codecs are: `wav` and `flac`. In spite of the fact that `aac` can use `96000Hz`, the bitrate corresponds to that of a lossy data compression format. Therefore, the following combinations can achieve this `24-bits/96kHz` capability:
+**mkchromecast** lets you cast using `24-bit/96kHz` high audio resolution. This is the *maximum chromecast audio capability*. The supported codecs are: `wav` and `flac`. In spite of the fact that `aac` can use `96000Hz` sample rate, the bitrate corresponds to that of a lossy data compression format. Therefore, the following combinations can achieve this `24-bit/96kHz` capability:
 
 * `wav` + `96000Hz` sample rate.
 * `flac` + `96000Hz` sample rate.
