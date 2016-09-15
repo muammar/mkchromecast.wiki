@@ -1,1 +1,121 @@
-More information soon.
+**mkchromecast** can cast without the need of pulseaudio. For that, you have to
+use the `ffmpeg` or `avconv` together with the `--alsa-device` flag.
+
+```
+python mkchromecast.py --encoder-backend ffmpeg --alsa-device hw:2,1
+```
+
+However, some previous configuration is needed. We will try to figure out how
+to build the `hw:X1,Y1` alsa device, and how to configure a `.asoundrc` file.
+
+First, check what are the cards available in your system with in
+`/proc/asound/cards`. Below an example:
+
+```
+  % cat /proc/asound/cards                                                                                                                             !10082
+
+ 0 [PCH            ]: HDA-Intel - HDA Intel PCH
+                      HDA Intel PCH at 0xc1814000 irq 57
+ 1 [HDMI           ]: HDA-Intel - HDA Intel HDMI
+                      HDA Intel HDMI at 0xc1810000 irq 61
+```
+
+In the case above, the principal card is `0 [PCH]: HDA-Intel - HDA Intel PCH`
+for which the index `X1` in `hw:X1,Y1` is `0`. Normally, our sound card can be
+built as `hw:0,0`. We will need this later.
+
+Second, we need to load the `snd-aloop` module:
+
+```
+sudo modprobe snd-aloop
+```
+
+This will create a new virtual device called `Loopback` that will be referenced
+as `hw:X2,Y2` and we will use later(more information can seen
+[here](http://www.alsa-project.org/main/index.php/Matrix:Module-aloop)).
+
+```
+  % cat /proc/asound/cards                                                                                                                             !10084
+
+ 0 [PCH            ]: HDA-Intel - HDA Intel PCH
+                      HDA Intel PCH at 0xc1814000 irq 57
+ 1 [HDMI           ]: HDA-Intel - HDA Intel HDMI
+                      HDA Intel HDMI at 0xc1810000 irq 61
+ 2 [Loopback       ]: Loopback - Loopback
+                      Loopback 1
+```
+
+As it can be seen, `Loopback` has an index `X2` equals `2`. This device is then
+`hw:2,1`.
+
+Finally, the `~.asoundrc` file is the one shown below. You have to change
+`hw:X1,Y1` accordingly:
+
+```
+pcm.!default {
+  type asym
+  playback.pcm "LoopAndReal"
+  #capture.pcm "looprec"
+  capture.pcm "hw:X1,Y1"
+}
+
+pcm.looprec {
+    type hw
+    card "Loopback"
+    device 1
+    subdevice 0
+}
+
+
+pcm.LoopAndReal {
+  type plug
+  slave.pcm mdev
+  route_policy "duplicate"
+}
+
+
+pcm.mdev {
+  type multi
+  slaves.a.pcm pcm.MixReale
+  slaves.a.channels 2
+  slaves.b.pcm pcm.MixLoopback
+  slaves.b.channels 2
+  bindings.0.slave a
+  bindings.0.channel 0
+  bindings.1.slave a
+  bindings.1.channel 1
+  bindings.2.slave b
+  bindings.2.channel 0
+  bindings.3.slave b
+  bindings.3.channel 1
+}
+
+
+pcm.MixReale {
+  type dmix
+  ipc_key 1024
+  slave {
+    pcm "hw:0,0"
+    rate 48000
+    #rate 44100
+    periods 128
+    period_time 0
+    period_size 1024 # must be power of 2
+    buffer_size 8192
+  }
+}
+
+pcm.MixLoopback {
+  type dmix
+  ipc_key 1025
+  slave {
+    pcm "hw:Loopback,0,0"
+    rate 48000
+    #rate 44100
+    periods 128
+    period_time 0
+    period_size 1024 # must be power of 2
+    buffer_size 8192
+  }
+}
+```
