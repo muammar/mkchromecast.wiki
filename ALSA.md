@@ -119,7 +119,7 @@ This will create a new [virtual device called `Loopback`](http://www.alsa-projec
                       Loopback 1
 ```
 
-As it can be seen, `Loopback` has an index `X2` equals `2`. This device is then `hw:2,1`.
+As it can be seen, `Loopback` has an index `X2` equals `2`. This device is then `hw:2,1`. This won't survive reboot. If you want to make this permanent, add `snd-aloop` to `/etc/modules`.
 
 Now we can execute **mkchromecast** passing all desired parameters:
 
