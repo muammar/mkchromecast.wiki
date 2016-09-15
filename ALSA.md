@@ -109,7 +109,9 @@ sudo modprobe snd-aloop
 This will create a new [virtual device called `Loopback`](http://www.alsa-project.org/main/index.php/Matrix:Module-aloop) that we above referenced as `hw:X2,Y2` and we will pass it to the `--alsa-device` flag of **mkchromecast**: 
 
 ```
-  % cat /proc/asound/cards                                                                                                                                   0 [PCH            ]: HDA-Intel - HDA Intel PCH
+  % cat /proc/asound/cards                                                                                                                               
+
+ 0 [PCH            ]: HDA-Intel - HDA Intel PCH
                       HDA Intel PCH at 0xc1814000 irq 57
  1 [HDMI           ]: HDA-Intel - HDA Intel HDMI
                       HDA Intel HDMI at 0xc1810000 irq 61
