@@ -48,7 +48,7 @@ as `hw:X2,Y2` and we will use later (more information can seen
 As it can be seen, `Loopback` has an index `X2` equals `2`. This device is then
 `hw:2,1`.
 
-Finally, the `~.asoundrc` file is the one shown below. You have to change
+Finally, the `~/.asoundrc` file is the one shown below. You have to change
 `hw:X1,Y1` accordingly:
 
 ```
