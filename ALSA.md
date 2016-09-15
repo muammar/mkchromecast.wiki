@@ -21,7 +21,7 @@ First, check what are the cards available in your system in `/proc/asound/cards`
                       HDA Intel HDMI at 0xc1810000 irq 61
 ```
 
-In the case above, the principal card is `0 [PCH]: HDA-Intel - HDA Intel PCH` for which the index `X1` is `0`. Normally, our needed alsa sound card (`hw:X1,Y1`) can be built as `hw:0,0`. We will need in next step.
+In the case above, the principal card is `0 [PCH]: HDA-Intel - HDA Intel PCH` for which the index `X1` is `0`. Normally, our needed alsa sound card (`hw:X1,Y1`) can be built as `hw:0,0`. We will need it in the next step.
 
 ## The `~/.asoundrc` file
 
