@@ -71,7 +71,7 @@ pcm.MixReale {
   type dmix
   ipc_key 1024
   slave {
-    pcm "hw:0,0"
+    pcm "hw:X1,Y1"
     rate 48000
     #rate 44100
     periods 128
