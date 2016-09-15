@@ -1,4 +1,4 @@
-**mkchromecast** can cast without the need of pulseaudio. For that, you have to use the `ffmpeg` or `avconv` together with the `--alsa-device` flag.
+**mkchromecast** can cast without the need of pulseaudio. For that, you have to use the `ffmpeg` or `avconv` together with the `--alsa-device` flag. You need to checkout the `alsa` branch for the moments. This change will be merged to `master` soon.
 
 For instance:
 
