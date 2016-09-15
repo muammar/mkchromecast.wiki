@@ -31,7 +31,7 @@ sudo modprobe snd-aloop
 ```
 
 This will create a new virtual device called `Loopback` that will be referenced
-as `hw:X2,Y2` and we will use later(more information can seen
+as `hw:X2,Y2` and we will use later (more information can seen
 [here](http://www.alsa-project.org/main/index.php/Matrix:Module-aloop)).
 
 ```
