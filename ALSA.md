@@ -126,3 +126,5 @@ Now we can execute **mkchromecast** passing all desired parameters:
 ```
 python mkchromecast.py --encoder-backend ffmpeg --alsa-device hw:2,1 -c aac --volume
 ```
+
+Happy Casting!
