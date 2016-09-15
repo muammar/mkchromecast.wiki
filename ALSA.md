@@ -1,52 +1,29 @@
-**mkchromecast** can cast without the need of pulseaudio. For that, you have to
-use the `ffmpeg` or `avconv` together with the `--alsa-device` flag.
+**mkchromecast** can cast without the need of pulseaudio. For that, you have to use the `ffmpeg` or `avconv` together with the `--alsa-device` flag.
+
+For instance:
 
 ```
 python mkchromecast.py --encoder-backend ffmpeg --alsa-device hw:2,1
 ```
 
-However, some previous configuration is needed. We will try to figure out how
-to build the `hw:X1,Y1` alsa device, and how to configure a `.asoundrc` file.
+However, some previous configuration is needed. We will try to figure out how to build the `hw:X1,Y1` alsa device needed to complete a `.asoundrc` configuration file, and the virtual alsa device `hw:X2,Y2` needed by the `--alsa-device` flag in **mkchromecast**.
 
-First, check what are the cards available in your system with in
-`/proc/asound/cards`. Below an example:
+
+## How to determine `X1`
+
+First, check what are the cards available in your system in `/proc/asound/cards`. Below an example:
 
 ```
-  % cat /proc/asound/cards                                                                                                                             !10082
-
+  % cat /proc/asound/cards                                                                                                                             
  0 [PCH            ]: HDA-Intel - HDA Intel PCH
                       HDA Intel PCH at 0xc1814000 irq 57
  1 [HDMI           ]: HDA-Intel - HDA Intel HDMI
                       HDA Intel HDMI at 0xc1810000 irq 61
 ```
 
-In the case above, the principal card is `0 [PCH]: HDA-Intel - HDA Intel PCH`
-for which the index `X1` in `hw:X1,Y1` is `0`. Normally, our sound card can be
-built as `hw:0,0`. We will need this later.
+In the case above, the principal card is `0 [PCH]: HDA-Intel - HDA Intel PCH` for which the index `X1` is `0`. Normally, our needed alsa sound card (`hw:X1,Y1`) can be built as `hw:0,0`. We will need this later.
 
-Second, we need to load the `snd-aloop` module:
-
-```
-sudo modprobe snd-aloop
-```
-
-This will create a new virtual device called `Loopback` that will be referenced
-as `hw:X2,Y2` and we will use later (more information can seen
-[here](http://www.alsa-project.org/main/index.php/Matrix:Module-aloop)).
-
-```
-  % cat /proc/asound/cards                                                                                                                             !10084
-
- 0 [PCH            ]: HDA-Intel - HDA Intel PCH
-                      HDA Intel PCH at 0xc1814000 irq 57
- 1 [HDMI           ]: HDA-Intel - HDA Intel HDMI
-                      HDA Intel HDMI at 0xc1810000 irq 61
- 2 [Loopback       ]: Loopback - Loopback
-                      Loopback 1
-```
-
-As it can be seen, `Loopback` has an index `X2` equals `2`. This device is then
-`hw:2,1`.
+## The `~/.asoundrc` file
 
 Finally, the `~/.asoundrc` file is the one shown below. You have to change
 `hw:X1,Y1` accordingly:
@@ -119,3 +96,29 @@ pcm.MixLoopback {
   }
 }
 ```
+
+
+Second, we need to load the `snd-aloop` module:
+
+```
+sudo modprobe snd-aloop
+```
+
+This will create a new virtual device called `Loopback` that will be referenced
+as `hw:X2,Y2` and we will use later (more information can seen
+[here](http://www.alsa-project.org/main/index.php/Matrix:Module-aloop)).
+
+```
+  % cat /proc/asound/cards                                                                                                                             !10084
+
+ 0 [PCH            ]: HDA-Intel - HDA Intel PCH
+                      HDA Intel PCH at 0xc1814000 irq 57
+ 1 [HDMI           ]: HDA-Intel - HDA Intel HDMI
+                      HDA Intel HDMI at 0xc1810000 irq 61
+ 2 [Loopback       ]: Loopback - Loopback
+                      Loopback 1
+```
+
+As it can be seen, `Loopback` has an index `X2` equals `2`. This device is then
+`hw:2,1`.
+
