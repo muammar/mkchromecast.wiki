@@ -50,7 +50,7 @@ Yes, but only if you are using `ffmpeg` or `avconv`. Additionally, it just works
 
 If your Cast Devices are not found, you may try checking your routers. [Check this report for more information](https://github.com/muammar/mkchromecast/issues/12).
 
-### I don't like pulseaudio in my Linux installation, can mkchromecast be used without it?.
+### I don't like pulseaudio, can mkchromecast be used without it in Linux?.
 
 Yes, using pure ALSA. Check https://github.com/muammar/mkchromecast/wiki/ALSA for more information.
 
