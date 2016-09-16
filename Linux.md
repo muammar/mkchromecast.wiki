@@ -35,3 +35,7 @@ After that, you are good to go.
 # Unmet dependencies
 
 It has been reported by some users running ubuntu some unmet dependencies. If you are experiencing this error, please [check this report](https://github.com/muammar/mkchromecast/issues/9). 
+
+# I don't want pulseaudio! I hate it!
+
+Sure, don't worry. Check the [ALSA](https://github.com/muammar/mkchromecast/wiki/ALSA) page :).
