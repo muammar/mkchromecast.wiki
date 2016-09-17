@@ -56,7 +56,7 @@ Yes, using pure ALSA. Check https://github.com/muammar/mkchromecast/wiki/ALSA fo
 
 ### What about radio stations, can I listed to them?
 
-Yes. Pass the `--source-url` flag followed by the URL that contains the stream. Note that this is not yet working for `.pls` or `.m3u` sources. For more information `mkchromecast -h`.
+Yes. Pass the `--source-url` flag followed by the URL that contains the stream. Note that this is not yet working for `.pls` or `.m3u` sources. For more information `mkchromecast -h`. This option may be useful for mpd users wanting to cast using the built-in mpd http streaming server. See [#19](https://github.com/muammar/mkchromecast/issues/19).
 
 ### Are there known issues?
 
