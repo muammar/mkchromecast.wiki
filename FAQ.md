@@ -21,7 +21,7 @@ The system tray checks if you have installed any of the supported `backends` in 
 This is because you have the **firewall turned on**, and my application is not signed. Therefore you have to add an exception to the firewall in order to avoid the need of allowing incoming connections when using **mkchromecast**. To do so, please refer to **Allowing specific applications** in
 [https://support.apple.com/en-us/HT201642](https://support.apple.com/en-us/HT201642).
 
-### How do I change the audio quality?
+### How do I change audio quality?
 
 That depends mostly on four factors: `bitrate`, `sample rate`, `audio coding formats` and how "audiophile" you are :). You may [try playing with the bitrate](https://github.com/muammar/mkchromecast/wiki/Audio-Quality) or [setting a higher sample rate](https://github.com/muammar/mkchromecast/wiki/Sample-rates). If you intend to use `bitrates` larger than 320 try lossless audio coding formats instead, *e.g.*: `wav` or `flac`.
 
@@ -53,6 +53,10 @@ If your Cast Devices are not found, you may try checking your routers. [Check th
 ### I don't like pulseaudio, can mkchromecast be used without it in Linux?.
 
 Yes, using pure ALSA. Check https://github.com/muammar/mkchromecast/wiki/ALSA for more information.
+
+### What about radio stations, can I listed to them?
+
+Yes. Pass the `--source-url` flag followed by the URL that contains the stream. Note that this is not yet working for `.pls` or `.m3u` sources. For more information `mkchromecast -h`.
 
 ### Are there known issues?
 
