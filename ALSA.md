@@ -127,4 +127,6 @@ Now we can execute **mkchromecast** passing all desired parameters:
 python mkchromecast.py --encoder-backend ffmpeg --alsa-device hw:2,1 -c aac --volume
 ```
 
+This will cast all your internal sound to your Google cast device. You can mute your speakers to listen only in your cast device. 
+
 Happy Casting!
