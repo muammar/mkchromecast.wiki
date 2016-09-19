@@ -1,4 +1,4 @@
-**mkchromecast** can cast to google cast without the need of pulseaudio. One advantage I have seen, is that delay is maximum 4 seconds. For that, you have to use the `ffmpeg` or `avconv` backends together with the **mkchromecast**'s `--alsa-device` flag. You need to checkout the `alsa` branch to test this feature for the moments. If you find any problems, please [report it here](https://github.com/muammar/mkchromecast/issues/).
+**mkchromecast** can cast to google cast without the need of pulseaudio. One advantage I have seen, is that delay is maximum 4 seconds. For that, you have to use the `ffmpeg` or `avconv` backends together with the **mkchromecast**'s `--alsa-device` flag. If you find any problems, please [report it here](https://github.com/muammar/mkchromecast/issues/).
 
 Example:
 
