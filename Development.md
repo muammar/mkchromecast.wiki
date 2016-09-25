@@ -1,0 +1,2 @@
+- **master** branch: Latest stable release.
+- **devel** branch: ongoing low-level development. 
