@@ -20,5 +20,6 @@ Very new features that can break `devel` should be developed in a different bran
 1. MINOR version when you add functionality in a backwards-compatible manner, and
 1. PATCH version when you make backwards-compatible bug fixes.
 
-*e.g.*: `1.0.1`. In the past, some versions with four digits were released, but now it is not accepted. 
+*e.g.*: `MAYOR.MINOR.PATCH -> 1.0.1`. In the past, some versions with four digits were released, but now it is not accepted. 
 
+To release, a tag following the aforementioned semantic is also needed. For debian packaging, the tags are the following structure `debian/MAYOR.MINOR.PATCH-REVISION`.
