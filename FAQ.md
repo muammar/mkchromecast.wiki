@@ -1,8 +1,8 @@
-In this page you will find a recompilation of frequently asked questions. You can also **navigate the pages shown in the right sidebar** of this [wiki](https://github.com/muammar/mkchromecast/wiki).
+In this page, you will find a recompilation of frequently asked questions. You can also **navigate the pages shown in the right sidebar** of this [wiki](https://github.com/muammar/mkchromecast/wiki).
 
 ### Does mkchromecast only work from command line?
 
-No. You can use the system tray menu by installing the standalone macOS app, or the debian package from the [download section](https://github.com/muammar/mkchromecast/releases/latest).
+No. You can use the system tray menu by installing the standalone macOS app, or the Debian package from the [download section](https://github.com/muammar/mkchromecast/releases/latest).
 
 ### The application stopped working, and I have no audio in my computer! I will sue you!
 
@@ -10,7 +10,7 @@ This is more likely to happen in macOS, and don't panic!. You only need to reset
 
 ### My headphones are not playing any sound after installing mkchromecast in macOS
 
-This is because of the method employed to change `input/output` sources (`bin/audiodevice`). In this case you need to reset the audio as described in the question above.
+This is because of the method employed to change `input/output` sources (`bin/audiodevice`). In this case, you need to reset the audio as described in the question above.
 
 ### Why do I see just one backend in the system tray?
 
@@ -27,13 +27,13 @@ That depends mostly on four factors: `bitrate`, `sample rate`, `audio coding for
 
 ### I am in Linux, how can I cast with mkchromecast?
 
-[Check this link](https://github.com/muammar/mkchromecast/wiki/Linux). Linux users have available a debian package.
+[Check this link](https://github.com/muammar/mkchromecast/wiki/Linux). Linux users have available a Debian package.
 
 ### Does the system tray work in Linux?
 
-Yes, it does. It is written using the Qt5 python bindings. You need to have them available in your linux distribution to use the system tray. Install `python-pyqt5` package. See [#10](https://github.com/muammar/mkchromecast/issues/10).
+Yes, it does. It is written using the Qt5 python bindings. You need to have them available for your Linux distribution to use the system tray. Install `python-pyqt5` package. See [#10](https://github.com/muammar/mkchromecast/issues/10).
 
-### It seems the microphone audio is being casted to my google cast device in macOS?
+### It seems the microphone audio is being cast to my google cast device in macOS?
 
 This is possibly due to Soundflower. See this
 [thread](https://www.reddit.com/r/Chromecast/comments/4bemu2/an_alternative_to_soundcast_written_in_python/d3nqcza). Verify that you have installed the [latest available version](https://github.com/muammar/mkchromecast/releases/latest).
@@ -44,19 +44,23 @@ If you have problems with dependencies, please [check here](https://github.com/m
 
 ### Has mkchromecast 24bits/96000Hz capability?
 
-Yes, but only if you are using `ffmpeg` or `avconv`. Additionally, it just works for the following combinations: `wav + 960000Hz` or  `flac + 96000Hz`. [See this report](https://github.com/muammar/mkchromecast/issues/11).
+Yes, but only if you are using `FFmpeg` or `avconv`. Additionally, it just works for the following combinations: `wav + 960000Hz` or  `flac + 96000Hz`. [See this report](https://github.com/muammar/mkchromecast/issues/11).
 
 ### No Cast Devices Found
 
 If your Cast Devices are not found, you may try checking your routers. [Check this report for more information](https://github.com/muammar/mkchromecast/issues/12).
 
-### I don't like pulseaudio, can mkchromecast be used without it in Linux?.
+### I don't like PulseAudio, can mkchromecast be used without it in Linux?.
 
 Yes, using pure ALSA. Check https://github.com/muammar/mkchromecast/wiki/ALSA for more information.
 
-### What about radio stations, can I listed to them?
+### What about radio stations, can I listen to them?
 
-Yes. Pass the `--source-url` flag followed by the URL that contains the stream. Note that this is not yet working for `.pls` or `.m3u` sources. For more information `mkchromecast -h`. This option may be useful for mpd users wanting to cast using the built-in mpd http streaming server. See [#19](https://github.com/muammar/mkchromecast/issues/19).
+Yes. Pass the `--source-url` flag followed by the URL that contains the stream. Note that this is not yet working for `.pls` or `.m3u` sources. For more information `mkchromecast -h`. This option may be useful for mpd users wanting to cast using the built-in mpd HTTP streaming server. See [#19](https://github.com/muammar/mkchromecast/issues/19).
+
+### I am using Debian or Debian based distro and getting `AttributeError: 'module' object has no attribute 'PROTOCOL_SSLv3'`. What can I do?
+
+See [#28](https://github.com/muammar/mkchromecast/issues/28#event-858256909) for instructions on how to solve it. 
 
 ### Are there known issues?
 
