@@ -60,7 +60,7 @@ Yes. Pass the `--source-url` flag followed by the URL that contains the stream. 
 
 ### I am using Debian or Debian based distro and getting `AttributeError: 'module' object has no attribute 'PROTOCOL_SSLv3'`. What can I do?
 
-See [#28](https://github.com/muammar/mkchromecast/issues/28#event-858256909) for instructions on how to solve it. 
+See [#28](https://github.com/muammar/mkchromecast/issues/28) for instructions on how to solve it. 
 
 ### Are there known issues?
 
