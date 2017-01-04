@@ -36,7 +36,7 @@ Yes, it does. It is written using the Qt5 python bindings. You need to have them
 ### It seems the microphone audio is being cast to my google cast device in macOS?
 
 This is possibly due to Soundflower. See this
-[thread](https://www.reddit.com/r/Chromecast/comments/4bemu2/an_alternative_to_soundcast_written_in_python/d3nqcza). Verify that you have installed the [latest available version](https://github.com/muammar/mkchromecast/releases/latest).
+[thread](https://www.reddit.com/r/Chromecast/comments/4bemu2/an_alternative_to_soundcast_written_in_python/d3nqcza), and this [report](https://github.com/muammar/mkchromecast/issues/37). Verify that you have installed the [latest available version](https://github.com/muammar/mkchromecast/releases/latest).
 
 ### dpkg: error processing package mkchromecast (--install)
 
