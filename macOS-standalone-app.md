@@ -1,10 +1,24 @@
-If for any reason you want to build the latest version in github of **mkchromecast**, or if you are seeing the [Illegal instruction: 4](https://github.com/muammar/mkchromecast/issues/4) error you need to install all **python3** and all requirements contained in `requirements_app.txt`:
+If for any reason you want to build the latest version in github of **mkchromecast**, or if you are seeing the [Illegal instruction: 4](https://github.com/muammar/mkchromecast/issues/4) error or any other porblem, you need to install all **python3** and all requirements contained in `requirements_app.txt`:
+
+Install homebrew (I think it is a non-intrusive package manager for macOS):
+
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+Install python3:
+
+```
+brew install python3
+```
+
+Install python requirements:
 
 ```
 pip3 install -r requirements_app.txt
 ``` 
 
-Then, you also need to install the following:
+Then, you also need to install the following python modules:
 
 ```
 pip3 install bs4 
@@ -20,7 +34,7 @@ brew install pyqt5 qt5
 Once it is done, use the `Makefile` as follows:
 
 ```
-make deploy
+make test
 ```
 
 This should create a `mkchromecast/dist` directory with both `dmg` and `app` files. Drag to install the app. Then, you can `clean` as follows:
