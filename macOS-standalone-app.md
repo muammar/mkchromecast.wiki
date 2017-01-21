@@ -1,4 +1,4 @@
-If for any reason you want to build the latest version in github of **mkchromecast**, or if you are seeing the [Illegal instruction: 4](https://github.com/muammar/mkchromecast/issues/4) error or any other porblem, you need to install all **python3** and all requirements contained in `requirements_app.txt`:
+If for any reason you want to build the latest version in github of **mkchromecast**, or if you are seeing the [Illegal instruction: 4](https://github.com/muammar/mkchromecast/issues/4) error or any other porblem, you need to install **python3** and all requirements contained in `requirements_app.txt`:
 
 Install homebrew (I think it is a non-intrusive package manager for macOS):
 
@@ -12,7 +12,19 @@ Install python3, and git:
 brew install python3 git
 ```
 
-Install python requirements:
+Once it is done, you can clone mkchromecast:
+
+```
+git clone https://github.com/muammar/mkchromecast
+```
+
+Now, get into the mkchromecast directory:
+
+```
+cd mkchromecast
+```
+
+Install the python3 requirements:
 
 ```
 pip3 install -r requirements_app.txt
@@ -31,13 +43,7 @@ Once the requirements are fulfilled, you will need to install `pyqt5` and `qt5` 
 brew install pyqt5 qt5
 ```
 
-Once it is done, you can clone mkchromecast:
-
-```
-git clone https://github.com/muammar/mkchromecast
-```
-
-use the `Makefile` as follows:
+To build the app, you need to use the provided `Makefile` as follows:
 
 ```
 make test
