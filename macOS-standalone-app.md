@@ -6,10 +6,10 @@ Install homebrew (I think it is a non-intrusive package manager for macOS):
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-Install python3:
+Install python3, and git:
 
 ```
-brew install python3
+brew install python3 git
 ```
 
 Install python requirements:
@@ -31,7 +31,13 @@ Once the requirements are fulfilled, you will need to install `pyqt5` and `qt5` 
 brew install pyqt5 qt5
 ```
 
-Once it is done, use the `Makefile` as follows:
+Once it is done, you can clone mkchromecast:
+
+```
+git clone https://github.com/muammar/mkchromecast
+```
+
+use the `Makefile` as follows:
 
 ```
 make test
