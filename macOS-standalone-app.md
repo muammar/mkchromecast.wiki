@@ -49,7 +49,13 @@ To build the app, you need to use the provided `Makefile` as follows:
 make test
 ```
 
-This should create a `mkchromecast/dist` directory with both `dmg` and `app` files. Drag to install the app. Then, you can `clean` as follows:
+This should create a `mkchromecast/dist` directory with both `dmg` and `app` files. Drag to install the app. You can check it with this:
+
+```
+open dist
+```
+
+Then, you can `clean` as follows:
 
 ```
 make clean
