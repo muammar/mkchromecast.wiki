@@ -62,6 +62,10 @@ Yes. Pass the `--source-url` flag followed by the URL that contains the stream. 
 
 See [#28](https://github.com/muammar/mkchromecast/issues/28) for instructions on how to solve it. 
 
+### I am using Ubuntu firewall, how can I use mkchromecast with it?
+
+Use this command: `sudo ufw allow 5000`. For more information, see [#42](https://github.com/muammar/mkchromecast/issues/42).
+
 ### Are there known issues?
 
 Yes, please [check here](https://github.com/muammar/mkchromecast#known-issues).
