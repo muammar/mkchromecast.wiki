@@ -68,7 +68,7 @@ Use this command: `sudo ufw allow 5000`. For more information, see [#42](https:/
 
 ### I am using a VPN, how can I cast with mkchromecast?
 
-Use the `--host` flag, and set your IP address manually. For more information, see[#55](https://github.com/muammar/mkchromecast/issues/55).
+Use the `--host` flag, and set your IP address manually. For more information, see [#55](https://github.com/muammar/mkchromecast/issues/55).
 
 ### Are there known issues?
 
