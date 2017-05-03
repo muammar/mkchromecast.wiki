@@ -70,6 +70,10 @@ Use this command: `sudo ufw allow 5000`. For more information, see [#42](https:/
 
 Use the `--host` flag, and set your IP address manually. For more information, see [#55](https://github.com/muammar/mkchromecast/issues/55).
 
+### I have Sonos speakers, can I cast using mkchromecast?
+
+The answer is: Yes. The only thing you need is to install `soco` python module. 
+
 ### Are there known issues?
 
 Yes, please [check here](https://github.com/muammar/mkchromecast#known-issues).
