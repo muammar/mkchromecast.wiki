@@ -46,7 +46,7 @@ brew install pyqt5 qt5
 To build the app, you need to use the provided `Makefile` as follows:
 
 ```
-make test
+make debug
 ```
 
 This should create a `mkchromecast/dist` directory with both `dmg` and `app` files. Drag to install the app. You can check it with this:
@@ -59,6 +59,20 @@ Then, you can `clean` as follows:
 
 ```
 make clean
+```
+
+## If the application fails to load
+
+That is most likely to be related to Qt5. You will need to fix the bundle. To do so, you need to clone macdeployqtfix:
+
+```
+git clone https://github.com/muammar/macdeployqtfix
+```
+
+Then, execute the following with **python2**:
+
+```
+python macdeployqtfix.py /path/to/mkchromecast.app/Contents/MacOS/APP /usr/local/Cellar/qt/X.Y.Z
 ```
 
 **Note**: Deploying using qt5 `5.6.1` is not working right now. I have submitted a [bug report in the qt bug tracking system](https://bugreports.qt.io/browse/QTBUG-54086). To install qt5`5.6.0` check this [issue in homebrew](https://github.com/Homebrew/homebrew-core/issues/1917).
