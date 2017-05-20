@@ -27,13 +27,13 @@ cd mkchromecast
 Install the python3 requirements:
 
 ```
-pip3 install -r requirements_app.txt
-``` 
+pip3 install -r requirements.txt
+```
 
 Then, you also need to install the following python modules:
 
 ```
-pip3 install bs4 
+pip3 install bs4
 pip3 install google py2app
 ```
 
@@ -62,3 +62,8 @@ make clean
 ```
 
 **Note**: Deploying using qt5 `5.6.1` is not working right now. I have submitted a [bug report in the qt bug tracking system](https://bugreports.qt.io/browse/QTBUG-54086). To install qt5`5.6.0` check this [issue in homebrew](https://github.com/Homebrew/homebrew-core/issues/1917).
+
+**Update**: the problem mentioned above has been finally fixed upstream.
+However, it is possible to fix Qt macOS bundles by using
+https://github.com/muammar/macdeployqtfix. I cloned this tool from
+@aurelien-rainone.
