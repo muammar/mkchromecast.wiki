@@ -82,6 +82,8 @@ This is because your macOS version is older than the version used to build this 
 
 Open `Settings` > `Security and Privacy` > `General`. Then, mark the option `Anywhere` from `Allow apps downloaded from` field. If you are using Sierra, then you will have to click on `open anyway` in the same menu as mentioned above and this will lift the block. 
 
+If you want to install from unkwnon sources you can also execute: `sudo spctl --master-disable`.
+
 ### Are there known issues?
 
 Yes, please [check here](https://github.com/muammar/mkchromecast#known-issues).
