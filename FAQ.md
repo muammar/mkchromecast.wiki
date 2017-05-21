@@ -78,6 +78,10 @@ The answer is: Yes. The only thing you need is to install `soco` python module.
 
 This is because your macOS version is older than the version used to build this bundle. You could fix the issue by executing from the command line `xcode-select --install`. 
 
+### I cannot open the application in macOS because it comes from unknown developer. What can I do?.
+
+Open `Settings` > `Security and Privacy` > `General`. Then, mark the option `Anywhere` from `Allow apps downloaded from` field. If you are using Sierra, then you will have to click on `open anyway` and this will lift the block. 
+
 ### Are there known issues?
 
 Yes, please [check here](https://github.com/muammar/mkchromecast#known-issues).
