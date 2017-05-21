@@ -4,7 +4,7 @@ In this page, you will find a recompilation of frequently asked questions. You c
 
 No. You can use the system tray menu by installing the standalone macOS app, or the Debian package from the [download section](https://github.com/muammar/mkchromecast/releases/latest).
 
-### The application stopped working, and I have no audio in my computer! I will sue you!
+### The application stopped working, and I have no audio on my computer! I will sue you!
 
 This is more likely to happen in macOS, and don't panic!. You only need to reset the audio. To do so execute `python mkchromecast.py -r`,  or if you are using the system tray, start it again and click on the `Reset audio` option. Another possibility is to go to `System Preferences` > `Sound` and select: `Internal Speakers` in `Output`, and `Internal Microphone` in `Input`.
 
