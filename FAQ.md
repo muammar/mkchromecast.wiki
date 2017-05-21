@@ -74,7 +74,7 @@ Use the `--host` flag, and set your IP address manually. For more information, s
 
 The answer is: Yes. The only thing you need is to install `soco` python module. 
 
-### dyld: Symbol not found: _getentropy error
+### `dyld: Symbol not found: _getentropy` error on macOS
 
 This is because your macOS version is older than the version used to build this bundle. You could fix the issue by executing from the command line `xcode-select --install`. 
 
