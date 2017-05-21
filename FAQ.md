@@ -80,7 +80,7 @@ This is because your macOS version is older than the version used to build this 
 
 ### I cannot open the application in macOS because it comes from unknown developer. What can I do?.
 
-Open `Settings` > `Security and Privacy` > `General`. Then, mark the option `Anywhere` from `Allow apps downloaded from` field. If you are using Sierra, then you will have to click on `open anyway` and this will lift the block. 
+Open `Settings` > `Security and Privacy` > `General`. Then, mark the option `Anywhere` from `Allow apps downloaded from` field. If you are using Sierra, then you will have to click on `open anyway` in the same menu as mentioned above and this will lift the block. 
 
 ### Are there known issues?
 
