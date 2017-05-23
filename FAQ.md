@@ -8,7 +8,7 @@ No. You can use the system tray menu by installing the standalone macOS app, or 
 
 This is more likely to happen in macOS, and don't panic!. You only need to reset the audio. To do so execute `python mkchromecast.py -r`,  or if you are using the system tray, start it again and click on the `Reset audio` option. Another possibility is to go to `System Preferences` > `Sound` and select: `Internal Speakers` in `Output`, and `Internal Microphone` in `Input`.
 
-### My headphones are not playing any sound after installing mkchromecast in macOS
+### My headphones are not playing any sound after installing mkchromecast on macOS
 
 This is because of the method employed to change `input/output` sources (`bin/audiodevice`). In this case, you need to reset the audio as described in the question above.
 
