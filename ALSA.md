@@ -1,4 +1,4 @@
-**mkchromecast** can cast to google cast without the need of pulseaudio. One advantage I have seen, is that delay is maximum 4 seconds. For that, you have to use the `ffmpeg` or `avconv` backends together with the **mkchromecast**'s `--alsa-device` flag. If you find any problems, please [report it here](https://github.com/muammar/mkchromecast/issues/).
+**Mkchromecast** can cast to google cast without the need of pulseaudio. One advantage I have seen, is that delay is maximum 4 seconds. For that, you have to use the `ffmpeg` or `avconv` backends together with the **Mkchromecast**'s `--alsa-device` flag. If you find any problems, please [report it here](https://github.com/muammar/mkchromecast/issues/).
 
 Example:
 
@@ -6,7 +6,7 @@ Example:
 python mkchromecast.py --encoder-backend ffmpeg --alsa-device hw:2,1
 ```
 
-However, some previous configuration is needed. We will try to figure out how to build the `hw:X1,Y1` alsa device needed to complete a `.asoundrc` configuration file, and the virtual alsa device `hw:X2,Y2` needed by the `--alsa-device` flag in **mkchromecast**. It seems that always `Y1` has to be `0` while `Y2` is `1`.
+However, some previous configuration is needed. We will try to figure out how to build the `hw:X1,Y1` alsa device needed to complete a `.asoundrc` configuration file, and the virtual alsa device `hw:X2,Y2` needed by the `--alsa-device` flag in **Mkchromecast**. It seems that always `Y1` has to be `0` while `Y2` is `1`.
 
 
 ## How to determine `hw:X1,Y1`
@@ -106,7 +106,7 @@ We now need to load the `snd-aloop` module:
 sudo modprobe snd-aloop
 ```
 
-This will create a new [virtual device called `Loopback`](http://www.alsa-project.org/main/index.php/Matrix:Module-aloop) that we above referenced as `hw:X2,Y2` and we will pass it to the `--alsa-device` flag of **mkchromecast**: 
+This will create a new [virtual device called `Loopback`](http://www.alsa-project.org/main/index.php/Matrix:Module-aloop) that we above referenced as `hw:X2,Y2` and we will pass it to the `--alsa-device` flag of **Mkchromecast**: 
 
 ```
   % cat /proc/asound/cards                                                                                                                               
@@ -121,7 +121,7 @@ This will create a new [virtual device called `Loopback`](http://www.alsa-projec
 
 As it can be seen, `Loopback` has an index `X2` equals `2`. This device is then `hw:2,1`. This won't survive reboot. If you want to make this permanent, add `snd-aloop` to `/etc/modules`.
 
-Now we can execute **mkchromecast** passing all desired parameters:
+Now we can execute **Mkchromecast** passing all desired parameters:
 
 ```
 python mkchromecast.py --encoder-backend ffmpeg --alsa-device hw:2,1 -c aac --volume
