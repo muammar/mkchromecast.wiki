@@ -1,4 +1,4 @@
-If for any reason you want to build the latest version in github of **mkchromecast**, or if you are seeing the [Illegal instruction: 4](https://github.com/muammar/mkchromecast/issues/4) error or any other porblem, you need to install **python3** and all requirements contained in `requirements.txt`:
+If for any reason you want to build the latest version in github of **Mkchromecast**, or if you are seeing the [Illegal instruction: 4](https://github.com/muammar/mkchromecast/issues/4) error or any other problem, you need to install **python3** and all requirements contained in `requirements.txt`:
 
 Install homebrew (I think it is a non-intrusive package manager for macOS):
 
