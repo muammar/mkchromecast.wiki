@@ -1,5 +1,9 @@
 In this page, you will find a recompilation of frequently asked questions. You can also **navigate the pages shown in the right sidebar** of this [wiki](https://github.com/muammar/mkchromecast/wiki).
 
+### Why is it called Mkchromecast? that name is awful!
+
+Yes, I know. Mk is basically the first letters of my name and last name. I was unemployed when I wrote this application and I was not very original or inventive with names. Sorry about that :).
+
 ### Does Mkchromecast only work from command line?
 
 No. You can use the system tray menu by installing the standalone macOS app, or the Debian package from the [download section](https://github.com/muammar/mkchromecast/releases/latest).
