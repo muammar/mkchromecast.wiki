@@ -2,7 +2,7 @@ In this page, you will find a recompilation of frequently asked questions. You c
 
 ### Why is it called Mkchromecast? that name is awful!
 
-Yes, I know. Mk is basically the first letters of my name and last name. I was unemployed when I wrote this application and I was not very original or inventive with names. Sorry about that :).
+Yes, I know. Mk is basically the first letters of my name and last name. I was unemployed when I wrote this app and I was not in the mood for writing cool or innovative names. Sorry about that :).
 
 ### Does Mkchromecast only work from command line?
 
