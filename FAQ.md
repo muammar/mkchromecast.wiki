@@ -1,6 +1,6 @@
 In this page, you will find a recompilation of frequently asked questions. You can also **navigate the pages shown in the right sidebar** of this [wiki](https://github.com/muammar/mkchromecast/wiki).
 
-### Why is it called Mkchromecast? that name is awful!
+### Why is it called Mkchromecast? that name is disgusting, horrible, terrible, dreadful, ghastly, nasty, vile, foul, revolting, repulsive, repugnant, odious, sickening, nauseating, yucky, gross, and beastly.
 
 Yes, I know. Mk is basically the first letters of my name and last name. I was unemployed when I wrote this app and I was not in the mood for writing cool or innovative names. Sorry about that :).
 
@@ -54,7 +54,7 @@ Yes, but only if you are using `FFmpeg` or `avconv`. Additionally, it just works
 
 If your Cast Devices are not found, you may try checking your routers. [Check this report for more information](https://github.com/muammar/mkchromecast/issues/12).
 
-### I don't like PulseAudio, can Mkchromecast be used without it in Linux?.
+### I don't like PulseAudio, can Mkchromecast be used without it in Linux?
 
 Yes, using pure ALSA. Check https://github.com/muammar/mkchromecast/wiki/ALSA for more information.
 
@@ -82,7 +82,7 @@ The answer is: Yes. The only thing you need is to install `soco` python module.
 
 This is because your macOS version is older than the version used to build this bundle. You could fix the issue by executing from the command line `xcode-select --install`. 
 
-### I cannot open the application in macOS because it comes from unknown developer. What can I do?.
+### I cannot open the application in macOS because it comes from unknown developer. What can I do?
 
 Open `Settings` > `Security and Privacy` > `General`. Then, mark the option `Anywhere` from `Allow apps downloaded from` field. If you are using Sierra, then you will have to click on `open anyway` in the same menu as mentioned above and this will lift the block. 
 
