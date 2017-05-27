@@ -50,9 +50,9 @@ If you have problems with dependencies, please [check here](https://github.com/m
 
 Yes, but only if you are using `FFmpeg` or `avconv`. Additionally, it just works for the following combinations: `wav + 960000Hz` or  `flac + 96000Hz`. [See this report](https://github.com/muammar/mkchromecast/issues/11).
 
-### No Cast Devices Found
+### No Streaming Devices Found
 
-If your Cast Devices are not found, you may try checking your routers. [Check this report for more information](https://github.com/muammar/mkchromecast/issues/12).
+If your Streaming Devices are not found, you may try checking your routers. [Check this report for more information](https://github.com/muammar/mkchromecast/issues/12).
 
 ### I don't like PulseAudio, can Mkchromecast be used without it in Linux?
 
