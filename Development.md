@@ -1,4 +1,4 @@
-## Git branches
+## Git Branches
 
 Below you will find some guidelines to contribute to the development of this application. To start with, the structure of the git repository is the following:
 
@@ -12,7 +12,7 @@ For fixing bugs related to stable releases, the development should be done eithe
 
 Very new features that could even break `devel` could be developed in a different branch. Of course, this later branch has to be always mergeable with `devel`. 
 
-## Tags and versioning
+## Tags and Versioning
 
 **Mkchromecast** versions follow the semantic:
 
