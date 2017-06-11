@@ -90,6 +90,10 @@ If you want to install from unknown sources you can also execute:
 
 `sudo spctl --master-disable`.
 
+### `CAST_INIT_TIMEOUT` error.
+
+This error is related to old versions of `pychromecast`. If you are experiencing this problem then you have to upgrade your `pychromecast` module. See [#72](https://github.com/muammar/mkchromecast/issues/72).
+
 ### Are there known issues?
 
 Yes, please [check here](https://github.com/muammar/mkchromecast#known-issues).
