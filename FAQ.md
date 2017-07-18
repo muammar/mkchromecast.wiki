@@ -52,7 +52,7 @@ Yes, but only if you are using `FFmpeg` or `avconv`. Additionally, it just works
 
 ### No Streaming Devices Found
 
-If your Streaming Devices are not found, you may try checking your routers. [Check this report for more information](https://github.com/muammar/mkchromecast/issues/12).
+If the Streaming Devices are not found, you may try checking your routers. [Check this report for more information](https://github.com/muammar/mkchromecast/issues/12).
 
 ### I don't like PulseAudio, can Mkchromecast be used without it in Linux?
 
@@ -74,7 +74,7 @@ Use this command: `sudo ufw allow 5000`. For more information, see [#42](https:/
 
 Use the `--host` flag, and set your IP address manually. For more information, see [#55](https://github.com/muammar/mkchromecast/issues/55).
 
-### I have Sonos speakers, can I cast using Mkchromecast?
+### I have Sonos speakers, can I cast to them using Mkchromecast?
 
 The answer is: Yes. The only thing you need is to install `soco` python module. 
 
