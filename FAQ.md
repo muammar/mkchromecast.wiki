@@ -6,7 +6,7 @@ Yes, I know. Mk is basically the first letters of my name and last name. I was u
 
 ### This application is rubbish. 
 
-Probably yes, but I am open to receive pull requests to improve it. So, be free to suggest changes to improve this work. 
+Probably yes, but I am open to receive pull requests to improve it. So, be free to suggest changes to make it better. 
 
 ### Does Mkchromecast only work from command line?
 
