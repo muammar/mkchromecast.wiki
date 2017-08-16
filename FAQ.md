@@ -4,6 +4,10 @@ In this page, you will find a recompilation of frequently asked questions. You c
 
 Yes, I know. Mk is basically the first letters of my name and last name. I was unemployed when I wrote this app and I was not in the mood for coming up with cool or innovative names. Sorry about that :).
 
+### This application is rubbish. 
+
+Probably yes, but I am open to receive pull requests to improve it. So, be free to suggest changes to improve this work. 
+
 ### Does Mkchromecast only work from command line?
 
 No. You can use the system tray menu by installing the standalone macOS app, or the Debian package from the [download section](https://github.com/muammar/mkchromecast/releases/latest).
