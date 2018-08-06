@@ -2,8 +2,7 @@
 
 Below you will find some guidelines to contribute to the development of this application. To start with, the structure of the git repository is the following:
 
-* `master` branch is used for delivering pre-releases (for testing purposes) but mostly stable releases. 
-* `devel` branch is used for active development (things can break here). 
+* `master` branch is used for active development. 
 * `debian` branch is there for everything related to Debian packaging. Normally, this branch will be up to date with respect to `master`. 
 * `gh-pages` branch contains all files needed by the http://mkchromecast.com website. 
 * `pyinstaller` was used for creating a macOS app, but this will not be used anymore. 
