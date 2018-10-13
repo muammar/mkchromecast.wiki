@@ -98,6 +98,11 @@ If you want to install from unknown sources you can also execute:
 
 This error is related to old versions of `pychromecast`. If you are experiencing this problem then you have to upgrade your `pychromecast` module. See [#72](https://github.com/muammar/mkchromecast/issues/72).
 
+### ImportError: PyQt5/QtCore.so: undefined symbol: PySlice_AdjustIndices
+
+Check [this issue](https://github.com/muammar/mkchromecast/issues/208) for a solution. 
+
+
 ### Are there known issues?
 
 Yes, please [check here](https://github.com/muammar/mkchromecast#known-issues).
