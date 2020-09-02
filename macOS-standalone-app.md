@@ -72,7 +72,7 @@ git clone https://github.com/muammar/macdeployqtfix
 Then, execute the following with **python2**:
 
 ```
-python macdeployqtfix.py /path/to/mkchromecast.app/Contents/MacOS/mkchromecast /usr/local/Cellar/qt/X.Y.Z
+python3 macdeployqtfix.py /path/to/mkchromecast.app/Contents/MacOS/Mkchromecast /usr/local/Cellar/qt/X.Y.Z
 ```
 
 **Note**: Deploying using qt5 `5.6.1` is not working right now. I have submitted a [bug report in the qt bug tracking system](https://bugreports.qt.io/browse/QTBUG-54086). To install qt5`5.6.0` check this [issue in homebrew](https://github.com/Homebrew/homebrew-core/issues/1917).
