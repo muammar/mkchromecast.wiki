@@ -69,7 +69,7 @@ That is most likely to be related to Qt5. You will need to fix the bundle. To do
 git clone https://github.com/muammar/macdeployqtfix
 ```
 
-Then, execute the following with **python2**:
+Then, execute the following with **python3**:
 
 ```
 python3 macdeployqtfix.py /path/to/mkchromecast.app/Contents/MacOS/Mkchromecast /usr/local/Cellar/qt/X.Y.Z
